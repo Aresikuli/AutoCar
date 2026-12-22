@@ -2,7 +2,17 @@
 
 Flutter 3.29.3 / Dart 3.7, Android e iOS. Firmware Arduino ESP32-S3 con PlatformIO. Interfaccia italiana.
 
-## Primo avvio
+## Installa su Android
+
+[Scarica AutoCar 1.0.0 (.apk)](downloads/AutoCar-1.0.0.apk?raw=true)
+
+1. Apri il link dal telefono Android. Accedi a GitHub con un account che ha accesso al repository privato.
+2. Apri il file scaricato. Se Android lo richiede, consenti al browser o al gestore file di installare app da questa fonte.
+3. Apri AutoCar e prova **Ghost** per usare radar e comandi senza collegare il rover.
+
+Richiede Android 5.0 (API 21) o successivo. L’APK usa la firma di debug del progetto per l’installazione diretta.
+
+## Primo avvio da sorgente
 
 1. Installa Flutter, configura Android Studio oppure Xcode e verifica con `flutter doctor`. Esegui `flutter pub get`, `flutter test`, `flutter run` sul telefono. Per iOS configura firma e team in Runner.
 2. Tocca **Ghost** per esplorare una stanza simulata 200 × 200 cm. Abilita il joystick oppure seleziona Autonoma RL e premi Avvia. STOP disarma entrambe. Il cambio scheda interrompe la guida. In Replay tocca un evento e torna in cima per rivedere le distanze.
